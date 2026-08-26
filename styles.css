@@ -1,73 +1,40 @@
 .parent{
     font-family:'Raleway', sans-serif;
     font-weight: bold;
-    display: grid;
+    color: whitesmoke;
     width: 600px;
     margin: auto;
+    display: grid;
     grid-template-columns: repeat(4, 1fr);
 }
 
 .item{
+    background-color: whitesmoke;
     color: #0f172a;
     text-align: center;
     font-size: xx-large;
     height: 55px;
-    grid-area: auto;
     grid-column-start: 1;
     grid-column-end: 5;
     grid-row-start: 1;
 }
 
 .item1{
-    color: #374152;
+    background-color: #0f172a;
+    color: whitesmoke;
     text-align: left;
     font-size: larger;
     height: 45px;
     text-indent: 15px;
     place-content: center;
     grid-column-start: 1;
-    grid-column-end: 2;
+    grid-column-end: 5;
     grid-row-start: 2;
 }
 
 .item2{
-    color: #78716d;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 2;
-    grid-column-end: 3;
-    grid-row-start: 2;
-}
-
-.item3{
-    color: #b45308;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 3;
-    grid-column-end: 4;
-    grid-row-start: 2;
-}
-
-.item4{
-    color: #14532d;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 4;
-    grid-column-end: 5;
-    grid-row-start: 2;
-}
-
-.item5{
-    color: #155e75;
+    background-color: #374152;
+    color: whitesmoke;
     text-align: left;
     font-size: larger;
     height: 45px;
@@ -75,47 +42,51 @@
     place-content: center;
     grid-column-start: 1;
     grid-column-end: 2;
+    grid-row-start: 3;
+}
+
+.item3{
+    background-color: #78716d;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 3;
+}
+
+.item4{
+    background-color: #b45308;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 3;
+}
+
+.item5{
+    background-color: #14532d;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 4;
+    grid-column-end: 5;
     grid-row-start: 3;
 }
 
 .item6{
-    color: #dc2726;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 2;
-    grid-column-end: 3;
-    grid-row-start: 3;
-}
-
-.item7{
-    color: #f59e0c;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 3;
-    grid-column-end: 4;
-    grid-row-start: 3;
-}
-
-.item8{
-    color: #065f46;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 4;
-    grid-column-end: 5;
-    grid-row-start: 3;
-}
-
-.item9{
-    color: #0984c7;
+    background-color: #27272a;
+    color: whitesmoke;
     text-align: left;
     font-size: larger;
     height: 45px;
@@ -123,47 +94,51 @@
     place-content: center;
     grid-column-start: 1;
     grid-column-end: 2;
+    grid-row-start: 4;
+}
+
+.item7{
+    background-color: #dc2726;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 4;
+}
+
+.item8{
+    background-color: #f59e0c;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 4;
+}
+
+.item9{
+    background-color: #065f46;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 4;
+    grid-column-end: 5;
     grid-row-start: 4;
 }
 
 .item10{
-    color: #ea580c;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 2;
-    grid-column-end: 3;
-    grid-row-start: 4;
-}
-
-.item11{
-    color: #4d7c0f;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 3;
-    grid-column-end: 4;
-    grid-row-start: 4;
-}
-
-.item12{
-    color: #134e4a;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 4;
-    grid-column-end: 5;
-    grid-row-start: 4;
-}
-
-.item13{
-    color: #a31caf;
+    background-color: #404040;
+    color: whitesmoke;
     text-align: left;
     font-size: larger;
     height: 45px;
@@ -171,47 +146,51 @@
     place-content: center;
     grid-column-start: 1;
     grid-column-end: 2;
+    grid-row-start: 5;
+}
+
+.item11{
+    background-color: #ea580c;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 5;
+}
+
+.item12{
+    background-color: #4d7c0f;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 5;
+}
+
+.item13{
+    background-color: #134e4a;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 4;
+    grid-column-end: 5;
     grid-row-start: 5;
 }
 
 .item14{
-    color: #be185e;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 2;
-    grid-column-end: 3;
-    grid-row-start: 5;
-}
-
-.item15{
-    color: #f43f5e;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 3;
-    grid-column-end: 4;
-    grid-row-start: 5;
-}
-
-.item16{
-    color: #0f172a;
-    text-align: left;
-    font-size: larger;
-    height: 45px;
-    text-indent: 15px;
-    place-content: center;
-    grid-column-start: 4;
-    grid-column-end: 5;
-    grid-row-start: 5;
-}
-
-.item17{
-    color: #6b21a8;
+    background-color: #a31caf;
+    color: whitesmoke;
     text-align: left;
     font-size: larger;
     height: 45px;
@@ -222,8 +201,9 @@
     grid-row-start: 6;
 }
 
-.item18{
-    color: #4c1d96;
+.item15{
+    background-color: #be185e;
+    color: whitesmoke;
     text-align: left;
     font-size: larger;
     height: 45px;
@@ -234,8 +214,48 @@
     grid-row-start: 6;
 }
 
+.item16{
+    background-color: #f43f5e;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 3;
+    grid-column-end: 5;
+    grid-row-start: 6;
+}
+
+.item17{
+    background-color: #6b21a8;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 7;
+}
+
+.item18{
+    background-color: #4c1d96;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 7;
+}
+
 .item19{
-    color: #312e81;
+    background-color: #312e81;
+    color: whitesmoke;
     text-align: left;
     font-size: larger;
     height: 45px;
@@ -243,11 +263,12 @@
     place-content: center;
     grid-column-start: 3;
     grid-column-end: 4;
-    grid-row-start: 6;
+    grid-row-start: 7;
 }
 
 .item20{
-    color: #1e3a8a;
+    background-color: #1e3a8a;
+    color: whitesmoke;
     text-align: left;
     font-size: larger;
     height: 45px;
@@ -255,5 +276,31 @@
     place-content: center;
     grid-column-start: 4;
     grid-column-end: 5;
-    grid-row-start: 6;
+    grid-row-start: 7;
+}
+
+.item21{
+    background-color: #0984c7;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 8;
+}
+
+.item22{
+    background-color: #155e75;
+    color: whitesmoke;
+    text-align: left;
+    font-size: larger;
+    height: 45px;
+    text-indent: 15px;
+    place-content: center;
+    grid-column-start: 3;
+    grid-column-end: 5;
+    grid-row-start: 8;
 }
